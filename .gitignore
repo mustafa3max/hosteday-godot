@@ -1,0 +1,11 @@
+hosteday_config.json
+firebase-config.json
+.hosteday_session.json
+.env
+.env.*
+.godot/
+exports/
+dist/
+release/**/staging/
+release/**/verification/
+*.import

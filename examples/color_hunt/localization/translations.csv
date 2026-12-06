@@ -1,0 +1,94 @@
+keys,en,ar
+game_title,Color Hunt,مطاردة الألوان
+email,Email,البريد الإلكتروني
+password,Password,كلمة المرور
+login,Login,تسجيل الدخول
+local_preview,Local preview,معاينة محلية
+logout,Logout,تسجيل الخروج
+target_color,Target color,اللون المستهدف
+captures,Captures,الاصطيادات
+players,Players,اللاعبون
+leaderboard,Leaderboard,لوحة المتصدرين
+connecting,Connecting...,جارٍ الاتصال...
+reconnecting,Reconnecting...,جارٍ إعادة الاتصال...
+connected,Connected,متصل
+offline,Offline,غير متصل
+settings,Settings,الإعدادات
+language,Language,اللغة
+bot,Bot,روبوت
+preview_player,Preview Player,لاعب المعاينة
+english,English,الإنجليزية
+arabic,Arabic,العربية
+loading_arena,Entering arena...,جارٍ دخول الساحة...
+local_preview_notice,Local simulation only. This is not secure multiplayer.,محاكاة محلية فقط. هذه ليست لعبة جماعية آمنة.
+game_server_unconfigured,Game server is not configured.,خادم اللعبة غير مُعد.
+game_server_connection_failed,Could not connect to the game server.,تعذر الاتصال بخادم اللعبة.
+game_server_protocol_error,Game server protocol message is invalid.,رسالة بروتوكول خادم اللعبة غير صالحة.
+game_server_error,The game server rejected the request.,رفض خادم اللعبة الطلب.
+auth_failed,Authentication failed. Check your credentials.,فشل تسجيل الدخول. تحقق من بياناتك.
+config_missing,hosteday_config.json is missing.,ملف hosteday_config.json غير موجود.
+config_invalid,hosteday_config.json still contains example values or invalid public settings.,يحتوي hosteday_config.json قيم المثال أو إعدادات عامة غير صالحة.
+stats_saved,Player statistics saved.,تم حفظ إحصاءات اللاعب.
+stats_unavailable,Statistics storage is unavailable.,تخزين الإحصاءات غير متاح.
+protected,Protected,محمي
+respawning,Respawning,إعادة الظهور
+target_arrow,Target direction,اتجاه الهدف
+profile,Player statistics,إحصاءات اللاعب
+retry,Retry,إعادة المحاولة
+cancel,Cancel,إلغاء
+back,Back,رجوع
+close,Close,إغلاق
+join,Join arena,دخول الساحة
+empty_email,Email is required.,البريد الإلكتروني مطلوب.
+empty_password,Password is required.,كلمة المرور مطلوبة.
+color_red,Red,أحمر
+color_blue,Blue,أزرق
+color_green,Green,أخضر
+color_yellow,Yellow,أصفر
+color_purple,Purple,بنفسجي
+color_orange,Orange,برتقالي
+color_pink,Pink,وردي
+color_cyan,Cyan,سماوي
+create_account,Create account,إنشاء حساب
+forgot_password,Forgot password?,نسيت كلمة المرور؟
+name,Name,الاسم
+confirm_password,Confirm password,تأكيد كلمة المرور
+processing,Processing...,جارٍ المعالجة...
+invalid_name,Enter a valid name.,أدخل اسماً صحيحاً.
+invalid_email,Enter a valid email address.,أدخل بريداً إلكترونياً صحيحاً.
+invalid_password,Password requirements are not met.,كلمة المرور لا تستوفي المتطلبات.
+password_mismatch,Passwords do not match.,كلمتا المرور غير متطابقتين.
+send_reset_link,Send reset link,إرسال رابط الاستعادة
+reset_email_sent,Password reset link sent if the account exists.,تم إرسال رابط الاستعادة إذا كان الحساب موجوداً.
+profile,Profile,الملف الشخصي
+update_profile,Update profile,تحديث الملف
+change_avatar,Change photo,تغيير الصورة
+email_verified,Email verified,البريد الإلكتروني مؤكد
+email_unverified,Email not verified,البريد الإلكتروني غير مؤكد
+resend_verification,Resend verification email,إعادة إرسال رسالة التأكيد
+request_password_reset,Send password reset email,إرسال بريد إعادة تعيين كلمة المرور
+delete_account,Delete account,حذف الحساب
+confirm_delete_account,Confirm account deletion,تأكيد حذف الحساب
+delete_account_warning,This permanently deletes your account. This action cannot be undone.,سيتم حذف حسابك نهائياً. لا يمكن التراجع عن هذا الإجراء.
+verification_email_sent,Verification email sent.,تم إرسال رسالة تأكيد البريد.
+profile_updated,Profile updated.,تم تحديث الملف الشخصي.
+avatar_updated,Profile photo updated.,تم تحديث صورة الملف.
+avatar_type_invalid,Choose a JPG, JPEG, PNG, or WebP image.,اختر صورة بصيغة JPG أو JPEG أو PNG أو WebP.
+avatar_size_invalid,The image must not exceed 5 MiB.,يجب ألا تتجاوز الصورة 5 MiB.
+session_expired,Your session expired. Sign in again.,انتهت جلسة الدخول. سجّل الدخول مجدداً.
+request_forbidden,You do not have permission for this action.,ليست لديك صلاحية هذا الإجراء.
+resource_unavailable,This feature is unavailable.,هذه الميزة غير متاحة.
+validation_error,Check the highlighted or submitted fields.,تحقق من الحقول المرسلة.
+too_many_requests,Too many attempts. Try again later.,محاولات كثيرة. حاول لاحقاً.
+network_error,Could not reach HosteDay. Check your connection.,تعذر الاتصال بـ HosteDay. تحقق من الشبكة.
+server_error,HosteDay could not complete the request.,تعذر على HosteDay إكمال الطلب.
+request_failed,The request failed.,فشل تنفيذ الطلب.
+you,YOU,أنت
+your_color,Your color,لونك
+switch_to_light,Light theme,الوضع الفاتح
+switch_to_dark,Dark theme,الوضع الداكن
+hosteday_platform,HosteDay platform,منصة HosteDay
+switch_theme,Switch theme,تبديل المظهر
+target_indicator,Target,الهدف
+mouse_controls,Mouse to move,المؤشر للحركة
+touch_controls,Touch joystick to move,عصا اللمس للحركة

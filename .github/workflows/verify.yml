@@ -1,0 +1,36 @@
+name: Verify HosteDay Godot
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: chickensoft-games/setup-godot@v2
+        with:
+          version: 4.7.1
+      - name: Parse addon and run deterministic tests
+        run: godot --headless --path . --editor --quit && godot --headless --path .
+      - name: Build and inspect release package
+        run: |
+          ./tool/package.sh 1.0.0
+          unzip -t release/1.0.0/hosteday-godot-1.0.0.zip
+  color-hunt:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: chickensoft-games/setup-godot@v2
+        with:
+          version: 4.7.1
+      - name: Import Color Hunt
+        working-directory: examples/color_hunt
+        run: godot --headless --path . --editor --quit
+      - name: Run Color Hunt gameplay tests
+        working-directory: examples/color_hunt
+        run: godot --headless --path . tests/test_runner.tscn
+      - name: Verify translations
+        working-directory: examples/color_hunt
+        run: python3 tests/verify_localization.py

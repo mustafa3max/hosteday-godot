@@ -1,0 +1,230 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/hud.gd" id="1"]
+[ext_resource type="Script" path="res://scripts/ui/virtual_joystick.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/ui/leaderboard_panel.gd" id="3"]
+[ext_resource type="Texture2D" path="res://assets/branding/hosteday-logo.png" id="4"]
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1")
+
+[node name="Root" type="Control" parent="."]
+mouse_filter = 2
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TopBar" type="PanelContainer" parent="Root"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 92.0
+grow_horizontal = 2
+mouse_filter = 0
+
+[node name="Margin" type="MarginContainer" parent="Root/TopBar"]
+layout_mode = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 10
+
+[node name="Nav" type="HFlowContainer" parent="Root/TopBar/Margin"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Logo" type="TextureRect" parent="Root/TopBar/Margin/Nav"]
+custom_minimum_size = Vector2(68, 68)
+layout_mode = 2
+texture = ExtResource("4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="OwnRow" type="HBoxContainer" parent="Root/TopBar/Margin/Nav"]
+layout_mode = 2
+
+[node name="OwnSwatch" type="ColorRect" parent="Root/TopBar/Margin/Nav/OwnRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 2
+
+[node name="OwnLabel" type="Label" parent="Root/TopBar/Margin/Nav/OwnRow"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "your_color"
+
+[node name="TargetRow" type="HBoxContainer" parent="Root/TopBar/Margin/Nav"]
+layout_mode = 2
+
+[node name="TargetSwatch" type="ColorRect" parent="Root/TopBar/Margin/Nav/TargetRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(34, 34)
+layout_mode = 2
+
+[node name="TargetLabel" type="Label" parent="Root/TopBar/Margin/Nav/TargetRow"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "target_color"
+
+[node name="StatsGroup" type="HBoxContainer" parent="Root/TopBar/Margin/Nav"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="CapturesLabel" type="Label" parent="Root/TopBar/Margin/Nav/StatsGroup"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "captures"
+
+[node name="PlayersLabel" type="Label" parent="Root/TopBar/Margin/Nav/StatsGroup"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "players"
+
+[node name="ConnectionLabel" type="Label" parent="Root/TopBar/Margin/Nav/StatsGroup"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "connecting"
+
+[node name="Spacer" type="Control" parent="Root/TopBar/Margin/Nav"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+
+[node name="StatsButton" type="Button" parent="Root/TopBar/Margin/Nav"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "profile"
+
+[node name="SettingsButton" type="Button" parent="Root/TopBar/Margin/Nav"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "settings"
+
+[node name="ThemeButton" type="Button" parent="Root/TopBar/Margin/Nav"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "switch_theme"
+
+[node name="RightRail" type="PanelContainer" parent="Root"]
+unique_name_in_owner = true
+mouse_filter = 0
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -304.0
+offset_top = 108.0
+offset_right = -16.0
+offset_bottom = 390.0
+grow_horizontal = 0
+
+[node name="RightMargin" type="MarginContainer" parent="Root/RightRail"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="Leaderboard" type="Control" parent="Root/RightRail/RightMargin"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(260, 260)
+layout_mode = 2
+mouse_filter = 2
+script = ExtResource("3")
+
+[node name="LocalNotice" type="Label" parent="Root"]
+unique_name_in_owner = true
+mouse_filter = 2
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -220.0
+offset_top = 102.0
+offset_right = 220.0
+offset_bottom = 130.0
+grow_horizontal = 2
+horizontal_alignment = 1
+text = "local_preview_notice"
+
+[node name="VirtualJoystick" type="Control" parent="Root"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 30.0
+offset_top = -190.0
+offset_right = 190.0
+offset_bottom = -30.0
+grow_vertical = 0
+script = ExtResource("2")
+
+[node name="TargetArrow" type="Label" parent="Root"]
+unique_name_in_owner = true
+visible = false
+mouse_filter = 2
+custom_minimum_size = Vector2(30, 30)
+layout_mode = 0
+text = "▲"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SettingsPanel" type="PanelContainer" parent="Root"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -180.0
+offset_top = -130.0
+offset_right = 180.0
+offset_bottom = 130.0
+
+[node name="SettingsVBox" type="VBoxContainer" parent="Root/SettingsPanel"]
+layout_mode = 2
+
+[node name="Logo" type="TextureRect" parent="Root/SettingsPanel/SettingsVBox"]
+custom_minimum_size = Vector2(72, 72)
+layout_mode = 2
+texture = ExtResource("4")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="LanguageButton" type="Button" parent="Root/SettingsPanel/SettingsVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "language"
+
+[node name="LogoutButton" type="Button" parent="Root/SettingsPanel/SettingsVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "logout"
+
+[node name="StatsPanel" type="PanelContainer" parent="Root"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -180.0
+offset_top = -100.0
+offset_right = 180.0
+offset_bottom = 100.0
+
+[node name="StatsText" type="Label" parent="Root/StatsPanel"]
+unique_name_in_owner = true
+layout_mode = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "profile"

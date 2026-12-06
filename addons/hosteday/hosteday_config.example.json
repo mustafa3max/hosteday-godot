@@ -1,0 +1,13 @@
+{
+  "project_domain": "your-project.hosteday.com",
+  "project_api_key": "",
+  "realtime_app_key": "",
+  "realtime_host": "",
+  "realtime_scheme": "wss",
+  "realtime_port": 443,
+  "features": {
+    "push_notifications": true,
+    "realtime_websockets": true,
+    "database_management": true
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "package": "hosteday_godot",
+  "version": "1.0.0",
+  "archive": "hosteday-godot-1.0.0.zip",
+  "install_root": "addons/hosteday/",
+  "godot_verified": [
+    "4.7.1"
+  ],
+  "external_runtime_dependencies": []
+}

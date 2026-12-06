@@ -1,0 +1,25 @@
+{
+  "arena_size": [2400, 1600],
+  "max_entities": 50,
+  "target_population": 12,
+  "colors": [
+    {"name": "Red", "hex": "#EF4444"},
+    {"name": "Blue", "hex": "#3B82F6"},
+    {"name": "Green", "hex": "#22C55E"},
+    {"name": "Yellow", "hex": "#EAB308"},
+    {"name": "Purple", "hex": "#8B5CF6"},
+    {"name": "Orange", "hex": "#F97316"},
+    {"name": "Pink", "hex": "#EC4899"},
+    {"name": "Cyan", "hex": "#06B6D4"}
+  ],
+  "player_radius": 24,
+  "capture_distance": 48,
+  "move_speed": 280,
+  "bot_speed": 220,
+  "respawn_protection_seconds": 3.0,
+  "safe_respawn_distance": 420,
+  "tick_rate": 20,
+  "hosteday_presence_channel": "color-hunt.arena.global",
+  "hosteday_public_channel": "color-hunt.announcements",
+  "hosteday_stats_resource": "color_hunt_stats"
+}
